@@ -1,0 +1,16 @@
+ATAJOS  (Super = tecla Windows)   q = cerrar
+
+Super + Enter          Terminal
+Super + E              Archivos
+Super + W              Navegador
+Super + T              Editor
+Super + C              Calculadora
+Super + Espacio        Apps
+Super + X              Centro de control
+Super + Z              Ajustes
+Super + L              Bloquear
+Super + Q              Cerrar ventana
+Super + F              Pantalla completa
+Super + Alt + Espacio  Ventana flotante
+Super + Ctrl + flechas Cambiar escritorio
+Super + F1             Esta ayuda
