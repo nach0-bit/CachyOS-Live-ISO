@@ -1,0 +1,8 @@
+[Trigger]
+Operation = Install
+Type = Package
+Target = cachyos-hypr-noctalia
+
+[Action]
+When = PostTransaction
+Exec = /usr/bin/sh /usr/share/nachito/instalar.sh
